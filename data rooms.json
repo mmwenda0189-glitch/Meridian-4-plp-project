@@ -1,0 +1,37 @@
+[
+    {
+        "id": "RM001",
+        "name": "Main Auditorium",
+        "capacity": 500,
+        "featured_session": "Opening Keynote",
+        "description": "Our largest venue hosting keynotes and main stage presentations with state-of-the-art audio-visual equipment."
+    },
+    {
+        "id": "RM002",
+        "name": "Innovation Lab",
+        "capacity": 150,
+        "featured_session": "AI in Practice Workshop",
+        "description": "A hands-on workspace for workshops and interactive technical sessions with modern workstations."
+    },
+    {
+        "id": "RM003",
+        "name": "Executive Lounge",
+        "capacity": 50,
+        "featured_session": "Executive Networking Reception",
+        "description": "An exclusive area for VIP and Executive pass holders with premium amenities and private meeting spaces."
+    },
+    {
+        "id": "RM004",
+        "name": "Networking Hall",
+        "capacity": 200,
+        "featured_session": "Networking Sessions",
+        "description": "A spacious hall designed for networking breaks, informal meetings, and attendee connections."
+    },
+    {
+        "id": "RM005",
+        "name": "Exhibition Area",
+        "capacity": 300,
+        "featured_session": "Startup Showcase",
+        "description": "An open exhibition space where technology companies and startups showcase their latest innovations."
+    }
+]
